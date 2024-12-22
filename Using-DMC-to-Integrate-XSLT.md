@@ -1,5 +1,3 @@
-Let me explain how the system transitions from the XSLT to PHP implementation in the Modern Campus CMS environment:
-
 1. **Component Integration** ([1](https://support.moderncampus.com/cms/technical-reference/templates/xsl-xml/index.html)):
 The process starts in the components.xsl file where the FWS Jobs component is defined:
 
