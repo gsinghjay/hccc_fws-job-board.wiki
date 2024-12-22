@@ -1,5 +1,3 @@
-I'll create comprehensive documentation about the Data Management Core (DMC) system based on the provided codebase.
-
 # Data Management Core (DMC) Documentation
 
 ## Overview
